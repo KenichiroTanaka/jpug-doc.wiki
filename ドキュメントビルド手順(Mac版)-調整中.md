@@ -41,9 +41,9 @@ $:~/dev/jpug-doc (doc_ja_9_4_work1)$ brew link gettext --force
 ```
 
 ## collateindex.pl 
-・別wikiを参照
+・ドキュメントビルド手順を参照
 ## 日本語用索引
-・別wikiを参照
+・ドキュメントビルド手順を参照
 
 ## configure
 * トップディレクトリで ./configure します。
