@@ -1,23 +1,25 @@
 JPUGの翻訳は、SGMLなどを利用しているために若干癖があります。
 こちらで翻訳の手順の理解の一役になればと思います。
 こちらの解説は、unix系及びmacをベースに説明させて頂いています。
-文書・書籍関連分科会への参加の仕方
 
-# MLに加入する
+# 文書・書籍関連分科会への参加の仕方
+
+## MLに加入する
 PostgreSQL 文書・書籍関連分科会への参加登録
 * https://www.postgresql.jp/wg/jpugdoc/pg721doc/postgresql-658766f830fb66f87c4d95a29023520679d14f1a3078306e53c252a0767b9332
 より
 jpug-docのMLに参加してください、翻訳にかんする多くの議論はこちらのML上で行われています。
 >https://ml.postgresql.jp/mailman/listinfo/jpug-doc/
 
-# git hubの基本的な利用手順
-## github(https://github.com/)に自分のアカウントを作成します。
-## jpugのpgsql-jp githubの　(https://github.com/pgsql-jp/jpug-doc)をforkします
+# 翻訳の下準備
+## githubの基本的な利用手順
+･ github(https://github.com/)に自分のアカウントを作成します。
+･ jpugのpgsql-jp githubの　(https://github.com/pgsql-jp/jpug-doc)をforkします
 >自分のレポジトリに
 >https://github.com/{user_name}/jpug-doc
 >ができてるのでこちらをcloneします
 
-#自分のマシンのローカルに、git cloneをおこないます。
+## 自分のマシンのローカルに、git cloneをおこないます。
 [local]
 ```bash
 git clone git@github.com:{user_name}/jpug-doc.git
@@ -26,9 +28,8 @@ git clone git@github.com:{user_name}/jpug-doc.git
 git clone git@github.com:{user_name}/jpug-doc.git {folder_name}
 とすれば指定のフォルダに格納できます。
 
-#翻訳分科会のwiki(余力があればML)に作業を行うファイルを宣言します。
-
-# 9.4予約表
+##翻訳分科会のwiki(余力があればML)に作業を行うファイルを宣言します。
+･ 9.4予約表
 > http://wiki.postgresql.jp/jpug-doc/index.php?9.4%CD%BD%CC%F3%C9%BD
 > basic認証のID/PW は別途MLでおたずねください。
 
@@ -36,8 +37,8 @@ git clone git@github.com:{user_name}/jpug-doc.git {folder_name}
 その横に、名前、ステータス(予約(名前しか書いてない状態)、着手、対応済み、9.3から変更無し(翻訳不要)、マージ済み)
 を記載して、翻訳を行うsgmlのファイルを予約してください。
 
-ローカルの作業用ブランチをつくります。
-# 作成したブランチに移動
+## ローカルの作業用ブランチをつくります。
+作成したブランチに移動
 ```bash
 $ :git checkout -b {ローカルブランチ名}
 $ :~/dev/jpug-doc (doc_ja_9_4)$ git branch
@@ -67,17 +68,18 @@ doc_ja_9_4(トピックブランチ) にコミットをマージします。 squ
  git merge --squash doc_ja_9_4_work1
  git commit -a -m "xxxx.sgmlのファイルを翻訳" // doc_ja_9_4のブランチです。
 ```
-#自分のgithubにpushします。
+## 自分のgithubにpushします。
 ```bash
 git push origin doc_ja_9_4
 ```
-#githubのサイトから、pgsql-jpにpull requestをおこないます。
+## githubのサイトから、pgsql-jpにpull requestをおこないます。
 
-#この後、MLの方にプルリクしたファイルと査読依頼のメールをだします。査読の調整はML上でおこないます。
+## 作業報告
+この後、MLの方にプルリクしたファイルと査読依頼のメールをだします。査読の調整はML上でおこないます。
 査読にて修正点がある婆は、上記の作業を繰り返して、修正していきます。
 同時にwikiの予約表の方も更新していってください。
 
-#他者の翻訳を取り込む
+## 他者の翻訳のとりこみ
 都度都度、pgsql-jpのほうから、他の方の修正を取り込んでおいてください。
 ```bash
 cd jpug-doc
@@ -93,38 +95,35 @@ $:git push origin {branch_name}
 ```
 
 # 翻訳の基本ルール
-コメント行は、開始終了タグで1行とること、元の英文をコメント化してその下に、翻訳を記載する。本文の翻訳は通例的に余計な空白は削除して左寄せにしておく。
-
-元の英文の中のタグは尊重してそのまま利用しましょう。
-
-句読点、記号「」（）などは、全角で記載します。ただし英語を囲んでいる場合などはそのまま、半角を利用します。(PL/pgSQL)
-
-英文の、WAL data 等の翻訳は、「WALデータ」 と空白をいれずに一つの単語とします。
-
+･ コメント行は、開始終了タグで1行とること、元の英文をコメント化してその下に、翻訳を記載する。本文の翻訳は通例的に余計な空白は削除して左寄せにしておく。
+･ 元の英文の中のタグは尊重してそのまま利用しましょう。
+･ 句読点、記号「」（）などは、全角で記載します。ただし英語を囲んでいる場合などはそのまま、半角を利用します。(PL/pgSQL)
+･ 英文の、WAL data 等の翻訳は、「WALデータ」 と空白をいれずに一つの単語とします。
 例
-> <!--
->      In this section we will sketch how <acronym>SQL</acronym> can be
->      embedded into a host language (e.g., <literal>C</literal>).
->      There are two main reasons why we want to use <acronym>SQL</acronym>
->      from a host language:
-> -->
-> 本節では、ホスト言語（例えば <literal>C</literal>）に<acronym>SQL</acronym>を埋め込む方法の概略を解説します。
-> ホスト言語から<acronym>SQL</acronym>を使用したい理由としては主に2つのものがあります。
-
+```
+<!--
+     In this section we will sketch how <acronym>SQL</acronym> can be
+     embedded into a host language (e.g., <literal>C</literal>).
+     There are two main reasons why we want to use <acronym>SQL</acronym>
+     from a host language:
+-->
+本節では、ホスト言語（例えば <literal>C</literal>）に<acronym>SQL</acronym>を埋め込む方法の概略を解説します。
+ホスト言語から<acronym>SQL</acronym>を使用したい理由としては主に2つのものがあります。
+```
 ## CDATAの翻訳での注意
 CDATA[]内でコメント化してもhtmlに変換した時に原文がそのまま表示されてしまいます。
 以下のよう、一旦閉じて再度コメント化します。
-> 
-> "<![CDATA["
-> としていたようです。
-> ]]>
-> <!--
-> /* by reference, variable length */
-> -->
-> <![CDATA[
-> 
-> ]]>
+```
+"<![CDATA["
+としていたようです。
+]]>
+<!--
+/* by reference, variable length */
+-->
+<![CDATA[
 
+]]>
+```
 
 # Ｑ＆Ａ
 ･ 翻訳で困った場合
