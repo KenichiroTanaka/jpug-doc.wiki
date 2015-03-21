@@ -3,7 +3,7 @@
 文字集合定義ファイル cset-utf8.desc を以下から取得する。
 https://gist.github.com/koyhoge/eb5e01fdcac612887c31
 
-## 環境変数
+## 環境変数を設定
 ```
 export SP_ENCODING=utf-8
 ```
