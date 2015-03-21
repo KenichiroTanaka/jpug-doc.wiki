@@ -61,8 +61,8 @@ $:~/jpug-doc (doc_ja_9_4_work1)$ LDFLAGS="-L/usr/local/opt/gettext/lib" CPPFLAGS
 
 ## ドキュメントビルド
 ・別wikiを参照
-### でエラーが起きた場合
-・catalog等へのパスをうたがってみる
+### ドキュメントビルドでエラーが起きた場合
+・catalog等へのパスをうたがってみる、catalogファイルを作成して、必要な情報を記載
 ```
 $: vi /usr/local/share/sgml/catalog
 ```
