@@ -17,10 +17,12 @@ $:~/jpug-doc/doc/src/sgml (doc_ja_9_4_work1)$ brew install docbook docbook-dsssl
 
 ### パスの設定
 インストールログのなかで、
-> you need to add the following to your ~/.bashrc:
-> export XML_CATALOG_FILES="/usr/local/etc/xml/catalog"
-> you need to add the following to your ~/.bashrc:
-> export SGML_CATALOG_FILES="/usr/local/etc/sgml/catalog"
+```
+you need to add the following to your ~/.bashrc:
+export XML_CATALOG_FILES="/usr/local/etc/xml/catalog"
+you need to add the following to your ~/.bashrc:
+export SGML_CATALOG_FILES="/usr/local/etc/sgml/catalog"
+```
 といわれてるとおもいますので、上記の２つのパスを設定します。
 ```bash
 echo 'export XML_CATALOG_FILES="/usr/local/etc/xml/catalog"' >> ~/.bashrc
@@ -46,6 +48,7 @@ $:~/dev/jpug-doc (doc_ja_9_4_work1)$ brew link gettext --force
 ## configure
 * トップディレクトリで ./configure します。
 * 通常のオプション(--enable-nls --with-libxml --with-libxslt )だけでなく、gettextのパスを認識させておきます。
+
 gettextが認識されて無い場合のエラー
 ```
 checking for library containing bind_textdomain_codeset... no
@@ -64,13 +67,14 @@ $:~/jpug-doc (doc_ja_9_4_work1)$ LDFLAGS="-L/usr/local/opt/gettext/lib" CPPFLAGS
 $: vi /usr/local/share/sgml/catalog
 ```
 (参考)下記内容を記載、バージョンによってはパスが代わるのでファイルがあるか確認すること
-> PUBLIC "-//James Clark//DTD DSSSL Flow Object Tree//EN" "/usr/local/Cellar/openjade/1.3.2/share/sgml/openjade/fot.dtd"
-> PUBLIC "ISO/IEC 10179:1996//DTD DSSSL Architecture//EN" "/usr/local/Cellar/openjade/1.3.2/share/sgml/openjade/dsssl.dtd"
-> PUBLIC "-//James Clark//DTD DSSSL Style Sheet//EN" "/usr/local/Cellar/openjade/1.3.2/share/sgml/openjade/style-sheet.dtd"
-> PUBLIC "-//OpenJade//DTD DSSSL Style Sheet//EN" "/usr/local/Cellar/openjade/1.3.2/share/sgml/openjade/style-sheet.dtd"
-> SYSTEM "/usr/local/Cellar/openjade/1.3.2/share/sgml/openjade/builtins.dsl" "/usr/local/Cellar/openjade/1.3.2/share/sgml/openjade/builtins.dsl"
-> CATALOG "/usr/local/Cellar/docbook/5.0/docbook/xml/4.2/docbook.cat"
-> CATALOG "/usr/local/Cellar/docbook-sgml/4.2/docbook/sgml/4.2/docbook.cat"
-> CATALOG "/usr/local/Cellar/docbook-dsssl/1.79/docbook-dsssl/catalog"
-
+```
+PUBLIC "-//James Clark//DTD DSSSL Flow Object Tree//EN" "/usr/local/Cellar/openjade/1.3.2/share/sgml/openjade/fot.dtd"
+PUBLIC "ISO/IEC 10179:1996//DTD DSSSL Architecture//EN" "/usr/local/Cellar/openjade/1.3.2/share/sgml/openjade/dsssl.dtd"
+PUBLIC "-//James Clark//DTD DSSSL Style Sheet//EN" "/usr/local/Cellar/openjade/1.3.2/share/sgml/openjade/style-sheet.dtd"
+PUBLIC "-//OpenJade//DTD DSSSL Style Sheet//EN" "/usr/local/Cellar/openjade/1.3.2/share/sgml/openjade/style-sheet.dtd"
+SYSTEM "/usr/local/Cellar/openjade/1.3.2/share/sgml/openjade/builtins.dsl" "/usr/local/Cellar/openjade/1.3.2/share/sgml/openjade/builtins.dsl"
+CATALOG "/usr/local/Cellar/docbook/5.0/docbook/xml/4.2/docbook.cat"
+CATALOG "/usr/local/Cellar/docbook-sgml/4.2/docbook/sgml/4.2/docbook.cat"
+CATALOG "/usr/local/Cellar/docbook-dsssl/1.79/docbook-dsssl/catalog"
+```
 恐らく、パスの設定をしておけばここの問題はおきないと思います。
