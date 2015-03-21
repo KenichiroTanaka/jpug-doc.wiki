@@ -5,7 +5,7 @@ https://gist.github.com/koyhoge/eb5e01fdcac612887c31
 
 ## 環境変数
 ```
-export SP_ENCODING=utf8
+export SP_ENCODING=utf-8
 ```
 
 ## 文字集合定義をpostgres.sgmlの先頭に追加
