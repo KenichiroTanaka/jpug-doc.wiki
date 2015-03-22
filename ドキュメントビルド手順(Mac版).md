@@ -33,11 +33,11 @@ http://ochien.seesaa.net/article/271988608.html
 を参照してgettextをインストールします。
 --force オプションをつけないとはいらないため--forceをつけて入れます。
 ```bash
-$:~/dev/jpug-doc (doc_ja_9_4_work1)$ brew install gettext
-$:~/dev/jpug-doc (doc_ja_9_4_work1)$ brew link gettext
+$:~/jpug-doc (doc_ja_9_4_work1)$ brew install gettext
+$:~/jpug-doc (doc_ja_9_4_work1)$ brew link gettext
 Warning: gettext is keg-only and must be linked with --force
 Note that doing so can interfere with building software.
-$:~/dev/jpug-doc (doc_ja_9_4_work1)$ brew link gettext --force
+$:~/jpug-doc (doc_ja_9_4_work1)$ brew link gettext --force
 ```
 
 ## collateindex.pl 
