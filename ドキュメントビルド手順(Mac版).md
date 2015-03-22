@@ -28,6 +28,11 @@ export SGML_CATALOG_FILES="/usr/local/etc/sgml/catalog"
 echo 'export XML_CATALOG_FILES="/usr/local/etc/xml/catalog"' >> ~/.bash_profile
 echo 'export SGML_CATALOG_FILES="/usr/local/etc/sgml/catalog"' >> ~/.bash_profile
 ```
+設定後はsourceする事をお忘れ無く
+```bash
+source ~/.bash_profile
+```
+
 ## gettextをインストール
 http://ochien.seesaa.net/article/271988608.html
 を参照してgettextをインストールします。
