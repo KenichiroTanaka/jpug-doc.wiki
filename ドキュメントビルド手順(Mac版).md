@@ -25,8 +25,8 @@ export SGML_CATALOG_FILES="/usr/local/etc/sgml/catalog"
 ```
 といわれてるとおもいますので、上記の２つのパスを設定します。
 ```bash
-echo 'export XML_CATALOG_FILES="/usr/local/etc/xml/catalog"' >> ~/.bashrc
-echo 'export SGML_CATALOG_FILES="/usr/local/etc/sgml/catalog"' >> ~/.bashrc
+echo 'export XML_CATALOG_FILES="/usr/local/etc/xml/catalog"' >> ~/.bash_profile
+echo 'export SGML_CATALOG_FILES="/usr/local/etc/sgml/catalog"' >> ~/.bash_profile
 ```
 ## gettextをインストール
 http://ochien.seesaa.net/article/271988608.html
