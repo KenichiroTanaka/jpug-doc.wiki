@@ -54,13 +54,14 @@ gettextが認識されて無い場合のエラー
 checking for library containing bind_textdomain_codeset... no
 configure: error: a {no} gettext implementation is required for NLS
 ```
-LDFLAGS,CPPFLAGSに、gettextのpassを追加
+LDFLAGS,CPPFLAGSに、gettextのpassを追加しつつconfigreを行う
 ```bash
 $:~/jpug-doc (doc_ja_9_4_work1)$ LDFLAGS="-L/usr/local/opt/gettext/lib" CPPFLAGS="-I/usr/local/opt/gettext/include" ./configure --enable-nls --with-libxml --with-libxslt 
 ```
 
 ## ドキュメントビルド
-・別wikiを参照
+・ドキュメントビルド手順を参照
+
 ### ドキュメントビルドでエラーが起きた場合
 ・catalog等へのパスをうたがってみる、catalogファイルを作成して、必要な情報を記載
 ```
