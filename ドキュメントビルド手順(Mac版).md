@@ -25,12 +25,12 @@ export SGML_CATALOG_FILES="/usr/local/etc/sgml/catalog"
 ```
 といわれてるとおもいますので、上記の２つのパスを設定します。
 ```bash
-echo 'export XML_CATALOG_FILES="/usr/local/etc/xml/catalog"' >> ~/.bash_profile
-echo 'export SGML_CATALOG_FILES="/usr/local/etc/sgml/catalog"' >> ~/.bash_profile
+$:echo 'export XML_CATALOG_FILES="/usr/local/etc/xml/catalog"' >> ~/.bash_profile
+$:echo 'export SGML_CATALOG_FILES="/usr/local/etc/sgml/catalog"' >> ~/.bash_profile
 ```
 設定後はsourceする事をお忘れ無く
 ```bash
-source ~/.bash_profile
+$:source ~/.bash_profile
 ```
 
 ## gettextをインストール
@@ -70,7 +70,7 @@ $:~/jpug-doc (doc_ja_9_4_work1)$ LDFLAGS="-L/usr/local/opt/gettext/lib" CPPFLAGS
 ### ドキュメントビルドでエラーが起きた場合
 ・catalog等へのパスをうたがってみる、catalogファイルを作成して、必要な情報を記載
 ```
-$: vi /usr/local/share/sgml/catalog
+$:vi /usr/local/share/sgml/catalog
 ```
 (参考)下記内容を記載、バージョンによってはパスが代わるのでファイルがあるか確認すること
 ```
