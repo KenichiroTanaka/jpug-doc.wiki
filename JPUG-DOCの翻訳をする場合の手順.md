@@ -99,7 +99,7 @@ git push origin doc_ja_9_4
 都度都度、pgsql-jpのほうから、他の方の修正を取り込んでおいてください。
 ```bash
 cd jpug-doc
-$:git remote add git@github.com:pgsql-jp/jpug-doc.git jpug　// pgsql-jpのremoteを追加。
+$:git remote add jpug git@github.com:pgsql-jp/jpug-doc.git 　// pgsql-jpのremoteを追加。
 $:~/jpug-doc (doc_ja_9_4)$ git remote -v
  jpug	git@github.com:pgsql-jp/jpug-doc.git (fetch)
  jpug	git@github.com:pgsql-jp/jpug-doc.git (push)
