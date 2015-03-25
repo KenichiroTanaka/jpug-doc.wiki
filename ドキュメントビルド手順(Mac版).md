@@ -1,3 +1,9 @@
+### 関連項目
+[Dockerでのビルド](https://github.com/tatsuo-ishii/docker-jpug-doc)
+
+[Macでのビルド](https://github.com/pgsql-jp/jpug-doc/wiki/%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E3%83%93%E3%83%AB%E3%83%89%E6%89%8B%E9%A0%86%28Mac%E7%89%88%29)
+***
+
 ## 必要な パッケージ のインストール
 homebrew http://brew.sh/index_ja.html を利用しますので、homebrewはインストールしておいてください。
 xcode も必要となると思います。
