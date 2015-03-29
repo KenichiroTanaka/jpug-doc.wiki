@@ -8,7 +8,7 @@ JPUGの翻訳は、SGMLなどを利用しているために若干癖がありま
 PostgreSQL 文書・書籍関連分科会への参加登録
 * https://www.postgresql.jp/wg/jpugdoc/pg721doc/postgresql-658766f830fb66f87c4d95a29023520679d14f1a3078306e53c252a0767b9332
 
-よりjpug-docのMLに参加してください、翻訳にかんする多くの議論はこちらのML上で行われています。
+よりjpug-docのMLに参加してください、翻訳に関する多くの議論はこちらのML上で行われています。
 
 * https://ml.postgresql.jp/mailman/listinfo/jpug-doc/
 
