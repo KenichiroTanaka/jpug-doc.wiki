@@ -5,6 +5,20 @@ git diff -R REL9_4_2  -R REL9_4_3 doc/src/sgml/ | grep ^diff | awk "{ print \$NF
 
 #翻訳開始時に行う作業
 9_4_4の場合
+
+前提：過去に以下が実行されていること<BR>
+git remote add pgsql https://github.com/postgres/postgres.git <BR>
+git remote -vで登録状況は確認できます。<BR>
+
+##本家のgithubから差分のソースを持ってくる
+git checkout master<BR>
+git pull pgsql master<BR>
+<BR>
+##タグを取得して反映する。これはjpug-docのリポジトリを直接操作する
+
+git pull pgsql --tags
+git push origin REL9_4_4
+
 ## REL9_4_4 を反映
 $ git fetch pgsql REL9_4_4<BR>
 $ git merge --no-ff --no-commit FETCH_HEAD<BR>
