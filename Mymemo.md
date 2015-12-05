@@ -1,5 +1,10 @@
 My作業Memo
 
+#リモートの別リポジトリのブランチを持ってくる。pgsqlのリモートブランチを持ってきたい場合。
+
+git remote add pgsql https://github.com/postgres/postgres.git
+git fetch pgsql -a
+
 #git上でsgml以下のファイルの違いを確認する
 git diff -R REL9_4_2  -R REL9_4_3 doc/src/sgml/ | grep ^diff | awk "{ print \$NF;}" | sed s@a/doc/src/sgml/@@ 
 
