@@ -35,3 +35,7 @@ $ git checkout --theirs doc<BR>
 ### 反映確認
 $ git diff --stat doc_ja_9_4 doc/src/sgml<BR>
 <BR>
+
+#ファイル変更量の確認
+
+git diff --stat REL9_4_0 REL_9_4_1 doc/src/sgml
