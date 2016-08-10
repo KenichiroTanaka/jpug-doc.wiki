@@ -21,8 +21,8 @@ git pull pgsql master<BR>
 <BR>
 ##タグを取得して反映する。これはjpug-docのリポジトリを直接操作する
 
-git pull pgsql --tags
-git push origin REL9_4_4
+git pull pgsql --tags<BR>
+git push origin REL9_4_4<BR>
 
 ## REL9_4_4 を反映
 $ git fetch pgsql REL9_4_4<BR>
